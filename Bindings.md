@@ -22,6 +22,7 @@
   - [Class: StringOperationBindings](#class-stringoperationbindings)
   - [Class: StringVariableAssertions](#class-stringvariableassertions)
   - [Class: StringVariableManipulationBindings](#class-stringvariablemanipulationbindings)
+  - [Class: TestStateAssertions](#class-teststateassertions)
   - [Class: VariableXmlBindings](#class-variablexmlbindings)
   - [Class: WaitBindings](#class-waitbindings)
 
@@ -313,6 +314,19 @@ Step bindings providing string-related assertions on scenario variables.
 | StringVariableNotStartsWith | Then the value of variable '(.\*)' does not start with '(.\*)' | Then step: Asserts that the specified variable's string value does not start with the given prefix.<br>*variableName*: The variable to inspect.<br>*prefix*: The prefix that must not match. |
 | StringVariableStartsWith | Then the value of variable '(.\*)' starts with: | Then step: Asserts that the specified variable's string value starts with the given prefix.<br>*variableName*: The variable to inspect.<br>*prefix*: The expected prefix. |
 | StringVariableStartsWith | Then the value of variable '(.\*)' starts with '(.\*)' | Then step: Asserts that the specified variable's string value starts with the given prefix.<br>*variableName*: The variable to inspect.<br>*prefix*: The expected prefix. |
+
+
+<a id="class-rotbarschreqnrollbindingsassertionsteststateassertions"></a>
+## Class: Rotbarsch.Reqnroll.Bindings.Assertions.TestStateAssertions
+
+Stepbindings providing ways to instantly set the state of the running test and terminate execution.
+
+| MethodName | BindingValue | Comments |
+|------------|--------------|----------|
+| Fail | Then mark the test instantly as failed with the following message: | Stops test execution and marks the test as failed.<br>*message*: Message to associate with test result. |
+| Ignore | Then mark the test instantly as ignored with the following message: | Stops test execution and marks the test as ignored.<br>*message*: Message to associate with test result. |
+| Inconclusive | Then mark the test instantly as inconclusive with the following message: | Stops test execution and marks the test as inconclusive.<br>*message*: Message to associate with test result. |
+| Pass | Then mark the test instantly as passed with the following message: | Stops test execution and marks the test as passed.<br>*message*: Message to associate with test result. |
 
 
 <a id="class-rotbarschreqnrollbindingsutilitydebugbindings"></a>
